@@ -5,7 +5,7 @@
 <h1 align="center">MinePass</h1>
 
 <p align="center">
-MinePass is a Paper plugin that places a password gate in front of world entry. It uses Minecraft's native Dialog API during the connection configuration phase instead of waiting for a normal join event.
+MinePass is a Paper plugin that places a password gate in front of world entry. It uses Minecraft's native Dialog API during the connection configuration phase instead of waiting for a normal join event. 
 </p>
 
 <p align="center">
