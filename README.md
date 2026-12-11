@@ -32,7 +32,7 @@ MinePass targets:
 - Paper 26.2
 - Paper 26.3
 
-The project uses the oldest supported Paper API as its compile target where possible, allowing the same plugin jar to run across compatible newer Paper versions.
+The project uses the oldest supported Paper API as its compile target where possible, allowing the same plugin jar to run across compatible newer Paper versions. 
 
 ---
 
